@@ -6,4 +6,8 @@ Currently it requires and old DOS version of LISP called IQ LISP.  IQ LISP is si
 
 Here are a few images of it loading and the initial boot screen.
 
-![](https://github.com/jvburnes/microworld/blob/master/images/iq_001.png)
+![Load and Start Screen](https://github.com/jvburnes/microworld/blob/master/images/iq_001.png)
+
+![Welcome Screen](https://github.com/jvburnes/microworld/blob/master/images/iq_002.png)
+
+![In Game](https://github.com/jvburnes/microworld/blob/master/images/iq_006.png)
