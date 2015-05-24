@@ -6,4 +6,4 @@ Currently it requires and old DOS version of LISP called IQ LISP.  IQ LISP is si
 
 Here are a few images of it loading and the initial boot screen.
 
-![Alt My Image](images/iq_001.png)
+![Azure App Settings](blob/master/microworld/images/iq_001.png?raw=true)
