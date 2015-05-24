@@ -6,3 +6,4 @@ Currently it requires and old DOS version of LISP called IQ LISP.  IQ LISP is si
 
 Here are a few images of it loading and the initial boot screen.
 
+![Load and Start]([[images/iq_001.png]])
